@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/274a2b66-ef82-4d44-94f5-9ee041b8c253)
 
-<div>
+<div align="right">  
 
   <h3>hey, i'm jesper <img src="https://cdn.discordapp.com/emojis/1522026230860218528.webp?size=32&animated=true" height="24" align="center" /></h3>
 

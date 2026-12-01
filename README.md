@@ -1,3 +1,5 @@
+<div align="inline">
+
 ![image](https://github.com/user-attachments/assets/274a2b66-ef82-4d44-94f5-9ee041b8c253)
 
 <div align="right">  
@@ -16,3 +18,6 @@
 
  <i>ok yeah, i think that's enough yapping</i>
  </div>
+
+  
+</div>
